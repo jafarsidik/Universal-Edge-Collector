@@ -1,10 +1,9 @@
 """Tests for transport client."""
 
-import pytest
 
 from uac.transport.exception import (
-    TransportError,
     TransportConnectionError,
+    TransportError,
     TransportRequestError,
 )
 

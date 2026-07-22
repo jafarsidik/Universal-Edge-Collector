@@ -23,3 +23,9 @@ class RegistryClient:
                 "collector_version": __version__,
             },
         )
+
+    def deregister(self, collector_id: str) -> dict[str, Any]:
+        return self.transport.post(
+            "/api/v1/deregister",
+            {"collector_id": collector_id},
+        )

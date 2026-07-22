@@ -8,7 +8,7 @@ from uac.config.models import CollectorConfig
 from uac.core.health import HealthChecker
 from uac.plugin.loader import PluginLoader
 from uac.plugin.manager import PluginManager
-from uac.plugin.registry import PluginRegistry, PluginInfo
+from uac.plugin.registry import PluginInfo, PluginRegistry
 from uac.queue.buffer import TelemetryBuffer
 
 

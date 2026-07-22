@@ -2,7 +2,6 @@ import logging
 
 from uac.app import CollectorApplication
 
-
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s | %(levelname)s | %(message)s",

@@ -1,6 +1,5 @@
 """Integration tests for collector enrollment."""
 
-import pytest
 
 
 def test_enrollment_placeholder():

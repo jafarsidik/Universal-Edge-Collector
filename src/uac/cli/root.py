@@ -5,6 +5,7 @@ import typer
 from uac.cli.install import install_command
 from uac.cli.start import start_command
 from uac.cli.status import status_command
+from uac.cli.uninstall import uninstall_command
 from uac.version import __version__
 
 app = typer.Typer(
@@ -16,6 +17,7 @@ app = typer.Typer(
 app.command(name="start")(start_command)
 app.command(name="status")(status_command)
 app.command(name="install")(install_command)
+app.command(name="uninstall")(uninstall_command)
 
 
 @app.command()

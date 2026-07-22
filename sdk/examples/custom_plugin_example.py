@@ -2,7 +2,7 @@
 
 from typing import Any
 
-from sdk.base import PluginBase, PluginMeta
+from sdk.base import PluginBase
 from sdk.decorators import plugin_metadata
 
 

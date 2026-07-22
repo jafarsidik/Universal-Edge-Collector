@@ -6,11 +6,11 @@ Import from this module to build custom plugins:
     from sdk.base import BasePlugin, PluginMeta
 """
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Any
 
 from uac.plugin.base import BasePlugin
-from uac.plugin.models import TelemetryEvent, Severity
+from uac.plugin.models import Severity, TelemetryEvent
 
 
 @dataclass
