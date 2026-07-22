@@ -1,0 +1,1 @@
+"""Azure cloud plugin package."""

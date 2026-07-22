@@ -1,0 +1,1 @@
+"""Sophos firewall plugin package."""

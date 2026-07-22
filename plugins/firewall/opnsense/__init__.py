@@ -1,0 +1,1 @@
+"""OPNsense firewall plugin package."""

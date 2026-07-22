@@ -1,0 +1,1 @@
+"""FortiGate firewall plugin package."""

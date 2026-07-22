@@ -1,0 +1,1 @@
+"""Syslog network plugin package."""

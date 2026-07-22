@@ -1,0 +1,9 @@
+# Universal Edge Collector Configuration
+# This file is managed by the cloud platform.
+
+cloud_url: "{{ cloud_url }}"
+enrollment_token: "{{ enrollment_token }}"
+collector_id: "{{ collector_id }}"
+heartbeat_interval: 30
+plugin_path: "/opt/uac/plugins"
+log_level: "INFO"
